@@ -1,0 +1,38 @@
+# Ignore dataset and large generated output
+/data/
+/data/*
+
+# Ignore model checkpoints and large binaries
+/models/
+*.pth
+*.pt
+
+# Ignore outputs, logs and caches
+/output/
+/runs/
+/demo_output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Visual Studio / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# environment
+env/
+venv/
+ENV/
